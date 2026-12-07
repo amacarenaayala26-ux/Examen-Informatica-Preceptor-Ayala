@@ -2,7 +2,7 @@
 
 Mínimo 3 búsquedas. Una sección por búsqueda.https://www.perplexity.ai/session/58ba55cf-de96-4cf6-92d2-fb9c75c7f885
 
-## Búsqueda 1
+## Búsqueda 1 
 - **Pregunta que hice:¿Qué obligaciones nacionales hay sobre la asistencia en secundaria y cómo orientan el trabajo con ausentismo?
 - **Dato obtenido:•	Ley 26.206 (sancionada en 2006): el art. 16 extiende la obligatoriedad escolar hasta la finalización del nivel secundario. El art. 29 define al secundario como obligatorio. El texto actualizado ubica el inicio de la obligatoriedad a los 4 años, pero el final del secundario no cambia.
 •	El art. 126 reconoce el derecho a concurrir a la escuela hasta completar la educación obligatoria y a recibir el apoyo económico, social, cultural y pedagógico necesario para completarla.
